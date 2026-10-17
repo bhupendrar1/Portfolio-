@@ -177,20 +177,21 @@ export default function Hero() {
                 </div>
 
                 {/* Image Container with Fallback */}
-                <div className="relative w-full aspect-[4/4.6] rounded-2xl overflow-hidden bg-gradient-to-b from-slate-900 via-slate-950 to-black border border-slate-800/80 flex items-center justify-center">
+                <div className="relative w-full aspect-[4/4.6] rounded-2xl overflow-hidden bg-slate-900 border border-slate-800/80 flex items-center justify-center">
                   {!imageError ? (
                     <img
                       src={personalInfo.assets.profileImage}
                       alt="Bhupendra Singh - MERN Stack Developer Headshot"
-                      className="w-full h-full object-cover object-center"
+                      className="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-[1.02]"
                       onLoad={(e) => {
                         if (e.target.naturalWidth <= 10) {
                           setImageError(true);
+                        } else {
+                          setImageError(false);
                         }
                       }}
                       onError={() => setImageError(true)}
                     />
-
                   ) : (
                     /* Elegant SVG Fallback & Monogram Card */
                     <div className="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-gradient-to-b from-[#131a29] to-[#0a0e17]">
@@ -209,8 +210,8 @@ export default function Hero() {
                     </div>
                   )}
 
-                  {/* Subtle vignette overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0d121d] via-transparent to-transparent opacity-80 pointer-events-none" />
+                  {/* Subtle bottom fade into card border */}
+                  <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#0d121d] via-[#0d121d]/40 to-transparent pointer-events-none" />
                 </div>
 
                 {/* Bottom Card Summary */}
