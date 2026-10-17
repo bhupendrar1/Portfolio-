@@ -35,3 +35,4 @@ export const experienceData = [
     tech: ["React.js", "JavaScript", "HTML5", "CSS3", "Responsive UI", "Component Design"]
   }
 ];
+

@@ -10,7 +10,7 @@
 This portfolio is built to help technical recruiters, engineering managers, and startup founders quickly evaluate:
 - **Core Identity & Target Roles:** Software Engineer / SDE — Fresher, MERN Stack Developer, Full Stack Developer, React.js / Frontend Developer.
 - **Genuine Engineering Work:** Production-grade full-stack projects featuring AI-powered resume parsing, banking transaction ledgers, task management dashboards, and audio streaming APIs.
-- **Academic Foundation & Problem-Solving:** B.Tech in CSE at Ajay Kumar Garg Engineering College (AKGEC, Ghaziabad), 250+ DSA problems solved on LeetCode (100 Days Badge), CodeChef 2★, and 3x SSB Recommendation.
+- **Academic Foundation & Problem-Solving:** B.Tech in CSE at Ajay Kumar Garg Engineering College (AKGEC, Ghaziabad), 250+ DSA problems solved on LeetCode (100 Days Badge), and 3x SSB Recommendation.
 - **Direct Accessibility:** Verified links to GitHub, LinkedIn, LeetCode, direct resume download, and a functional contact section.
 
 ---
@@ -45,7 +45,7 @@ Portfolio/
 │   │   ├── ProjectModal.jsx        # Architecture, challenges & key learnings modal
 │   │   ├── Experience.jsx          # Professional internship & society timeline
 │   │   ├── Education.jsx           # AKGEC B.Tech & KV Jhansi Class XII records
-│   │   ├── Achievements.jsx        # LeetCode 250+, CodeChef, SSB & hackathons
+│   │   ├── Achievements.jsx        # LeetCode 250+, SSB & hackathons
 │   │   ├── Certifications.jsx      # Infosys, 1Stop.AI, CodeQuadz & IBM Cognitive Class
 │   │   ├── Contact.jsx             # Form validation, direct email/phone & copy interaction
 │   │   ├── Footer.jsx              # Monogram, quick links & back-to-top trigger

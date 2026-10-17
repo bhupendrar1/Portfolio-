@@ -43,7 +43,6 @@ export default function Achievements() {
                 <span className="px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold bg-amber-500/20 text-amber-300 border border-amber-500/40">
                   LEETCODE · 100 DAYS BADGE
                 </span>
-                <span className="text-xs text-slate-400 font-mono">CodeChef 2★</span>
               </div>
               <h3 className="text-2xl font-bold text-white tracking-tight">
                 250+ Algorithmic Problems Solved

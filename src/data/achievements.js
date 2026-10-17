@@ -8,14 +8,6 @@ export const achievementsData = [
     url: "https://leetcode.com/u/ygVazV7twe/"
   },
   {
-    title: "2-Star Coder on CodeChef",
-    category: "Competitive Programming",
-    description: "Participated in 17+ rated competitive programming contests on CodeChef, sharpening speed, algorithmic efficiency, and edge-case handling.",
-    badge: "CodeChef 2★",
-    linkText: "View LeetCode / Coding Stats",
-    url: "https://leetcode.com/u/ygVazV7twe/"
-  },
-  {
     title: "3x Recommended for SSB",
     category: "Leadership & Teamwork",
     description: "Successfully recommended for the Services Selection Board on three separate occasions, demonstrating leadership qualities, effective communication, and crisis decision-making under intense pressure.",
@@ -40,3 +32,4 @@ export const achievementsData = [
     url: null
   }
 ];
+
