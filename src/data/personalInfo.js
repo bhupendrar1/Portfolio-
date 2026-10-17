@@ -46,8 +46,8 @@ export const personalInfo = {
       sub: "LeetCode & Coding Platforms"
     },
     {
-      label: "B.Tech CGPA",
-      value: "7.85",
+      label: "B.Tech SGPA",
+      value: "7.9*",
       sub: "AKGEC Ghaziabad (Oct 2023–Present)"
     },
     {

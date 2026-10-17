@@ -219,7 +219,7 @@ export default function Hero() {
                   <div className="flex items-center justify-between text-xs">
                     <span className="text-slate-400 font-medium">B.Tech CSE</span>
                     <span className="font-mono text-slate-200 bg-slate-800/80 px-2 py-0.5 rounded border border-slate-700">
-                      CGPA: 7.85*
+                      SGPA: 7.9*
                     </span>
                   </div>
 

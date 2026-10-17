@@ -4,8 +4,8 @@ export const educationData = [
     location: "Ghaziabad, Uttar Pradesh",
     degree: "Bachelor of Technology in Computer Science and Engineering (CSE)",
     period: "October 2023 – Present",
-    score: "CGPA: 7.85*",
-    scoreLabel: "Current CGPA (up to recent semester)",
+    score: "SGPA: 7.9*",
+    scoreLabel: "B.Tech CSE SGPA",
     highlights: [
       "Core coursework: Data Structures and Algorithms, Object-Oriented Programming (Java/C++), Database Management Systems, Operating Systems, Computer Networks.",
       "Active participant in technical coding clubs, hackathons, and departmental development initiatives."
